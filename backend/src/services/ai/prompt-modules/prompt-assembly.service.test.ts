@@ -68,13 +68,14 @@ describe('PromptAssemblyService', () => {
 			expect(names).toContain('lifecycle');
 			expect(names).toContain('user_profile_reference');
 			expect(names).toContain('learning_references');
+			expect(names).toContain('sop_norm_distinction');
 			// Architecture Upgrade modules
 			expect(names).toContain('role-boundary');
 			expect(names).toContain('capability-overlay');
 			expect(names).toContain('domain-sop');
 			expect(names).toContain('risk-policy');
 			expect(names).toContain('team-norms');
-			expect(names.length).toBe(17);
+			expect(names.length).toBe(18);
 		});
 
 		it('should use default token budget of 28000', () => {
